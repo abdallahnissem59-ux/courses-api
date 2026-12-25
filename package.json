@@ -1,0 +1,16 @@
+{
+  "name": "courses-api",
+  "version": "1.0.0",
+  "description": "REST API for courses using Node.js, Express and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
+}
